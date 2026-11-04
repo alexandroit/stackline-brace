@@ -1,6 +1,6 @@
 {
   "name": "@stackline/brace",
-  "version": "1.0.5",
+  "version": "1.0.6",
   "description": "Compatibility-first Browserify build of the modern Ace editor with inline workers",
   "type": "commonjs",
   "main": "./index.js",

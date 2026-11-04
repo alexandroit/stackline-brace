@@ -105,6 +105,10 @@ jobs:
         env:
           PACKAGE_EXISTS: ${{ steps.registry.outputs.package_exists }}
         run: test "$PACKAGE_EXISTS" = "true"
+      - name: Verify README version in the exact publish artifact
+        if: steps.registry.outputs.published != 'true'
+        run: python3 .github/scripts/check-release-readme.py artifact/*.tgz
+
       - name: Publish the exact CI tarball with provenance
         if: steps.registry.outputs.published == 'false' && steps.registry.outputs.package_exists == 'true'
         env:

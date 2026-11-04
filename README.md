@@ -10,7 +10,7 @@
 
 **[Documentation](https://alexandro.net/docs/vanilla/brace/)** | **[npm](https://www.npmjs.com/package/@stackline/brace)** | **[Issues](https://github.com/alexandroit/stackline-brace/issues)** | **[Repository](https://github.com/alexandroit/stackline-brace)**
 
-**Current package version:** `1.0.4`
+**Current package version:** `1.0.6`
 
 ---
 
@@ -22,7 +22,7 @@ A compatibility-first Browserify build of the modern Ace Editor. It preserves Br
 
 | Item | Value |
 | --- | --- |
-| Package | `@stackline/brace@1.0.5` |
+| Package | `@stackline/brace@1.0.6` |
 | Node.js runtime | `>=12` |
 | CommonJS / primary entry | `./index.js` |
 | ES module entry | `./index.mjs` |
