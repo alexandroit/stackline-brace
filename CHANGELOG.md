@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.0.5 - 2026-11-04
+
+- Update development dependency overrides for current security fixes.
+- Use patched Node.js tooling and validate release metadata against the package manifest.
+
 ## [1.0.2] - 2026-09-28
 
 - Replace the development-only Browserify dependency in browser tests and documentation builds with the existing esbuild toolchain, removing the unpatched elliptic advisory GHSA-848j-6mx2-7j84 from the full dependency tree.
