@@ -1,6 +1,6 @@
 {
   "name": "@stackline/brace",
-  "version": "1.0.6",
+  "version": "1.0.7",
   "description": "Compatibility-first Browserify build of the modern Ace editor with inline workers",
   "type": "commonjs",
   "main": "./index.js",
@@ -149,6 +149,6 @@
   },
   "overrides": {
     "qs": "6.16.0",
-    "minimatch@>=7 <11.0.4": "11.0.4"
+    "minimatch@>=7 <11.0.18": "11.0.18"
   }
 }

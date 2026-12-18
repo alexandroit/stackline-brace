@@ -10,9 +10,17 @@
 
 **[Documentation](https://alexandro.net/docs/vanilla/brace/)** | **[npm](https://www.npmjs.com/package/@stackline/brace)** | **[Issues](https://github.com/alexandroit/stackline-brace/issues)** | **[Repository](https://github.com/alexandroit/stackline-brace)**
 
-**Current package version:** `1.0.6`
+**Current package version:** `1.0.7`
 
 ---
+
+## What's new in 1.0.7
+
+Security maintenance release. The published runtime code and public API are unchanged.
+
+- Development and build dependencies moved to fixed releases: `cross-spawn` 7.1.2 (CVE-2026-137197, CVE-2026-137198), `minimatch` 11.0.18 (CVE-2026-140006, CVE-2026-140008).
+- CI and release builds run on the Node.js 24.24.0 security release (Node.js 22 and 26 lanes moved to 22.24.0 and 26.15.1 where tested).
+- `npm audit` of the development install reports 0 vulnerabilities (previously 4).
 
 ## Why this package?
 
@@ -22,7 +30,7 @@ A compatibility-first Browserify build of the modern Ace Editor. It preserves Br
 
 | Item | Value |
 | --- | --- |
-| Package | `@stackline/brace@1.0.6` |
+| Package | `@stackline/brace@1.0.7` |
 | Node.js runtime | `>=12` |
 | CommonJS / primary entry | `./index.js` |
 | ES module entry | `./index.mjs` |
